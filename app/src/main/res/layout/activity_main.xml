@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2EAEA"
+    android:padding="10dp"
+    android:textAlignment="center"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/headerView"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_margin="0dp"
+        android:background="#1E88E5"
+        android:text="Add Contact"
+        android:textSize="39dp" />
+
+
+    <!--ImageView: For contact thumbnail/image-->
+    <ImageView
+        android:id="@+id/thumbnailIv"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_below="@id/headerView"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:background="#c0c0c0"
+        android:src="@drawable/baseline_person_24" />
+
+    <!--EditText: First Name-->
+    <EditText
+
+        android:id="@+id/firstNameEt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/thumbnailIv"
+        android:layout_marginTop="10dp"
+        android:background="#fff"
+        android:hint="First Name"
+        android:inputType="textPersonName"
+        android:padding="10dp"
+        android:textColor="#000"
+        android:textColorHint="#c5c5c5" />
+
+    <!--EditText: Last Name-->
+    <EditText
+        android:id="@+id/lastNameEt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/firstNameEt"
+        android:layout_marginTop="10dp"
+        android:background="#fff"
+        android:hint="Last Name"
+        android:inputType="textPersonName"
+        android:padding="10dp"
+        android:textColor="#000"
+        android:textColorHint="#c5c5c5" />
+
+    <!--EditText: Phone Number (Mobile)-->
+    <EditText
+        android:id="@+id/phoneMobileEt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/lastNameEt"
+        android:layout_marginTop="10dp"
+        android:background="#fff"
+        android:hint="Phone (Mobile)"
+        android:inputType="phone"
+        android:padding="10dp"
+        android:textColor="#000"
+        android:textColorHint="#c5c5c5" />
+
+    <!--EditText: Phone Number (Home)-->
+    <EditText
+        android:id="@+id/phoneHomeEt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/phoneMobileEt"
+        android:layout_marginTop="10dp"
+        android:background="#fff"
+        android:hint="Phone (Home)"
+        android:inputType="phone"
+        android:padding="10dp"
+        android:textColor="#000"
+        android:textColorHint="#c5c5c5" />
+
+    <!--EditText: Email-->
+    <EditText
+        android:id="@+id/emailEt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/phoneHomeEt"
+        android:layout_marginTop="10dp"
+        android:background="#fff"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:padding="10dp"
+        android:textColor="#000"
+        android:textColorHint="#c5c5c5" />
+
+    <!--EditText: Address-->
+    <EditText
+        android:id="@+id/addressEt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/emailEt"
+        android:layout_marginTop="10dp"
+        android:background="#fff"
+        android:hint="Address"
+        android:inputType="textPostalAddress"
+        android:padding="10dp"
+        android:textColor="#000"
+        android:textColorHint="#c5c5c5" />
+
+    <TextView
+        android:id="@+id/mynameEt"
+        android:layout_width="match_parent"
+        android:layout_height="15dp"
+        android:layout_below="@id/addressEt"
+        android:layout_marginTop="150dp"
+        android:text=" Developed by Erwin G. Gidoc"
+        android:textColor="#090909" />
+
+    <!--FloatingActionButton: To save the contact-->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="10dp"
+        android:src="@drawable/baseline_check_24" />
+
+</RelativeLayout>
